@@ -1,0 +1,27 @@
+body {
+    background-color: dimgray(228,192,146);
+    background-image:url("https://www.laplandsafaris.com/_next/image?url=https%3A%2F%2Fa.storyblok.com%2Ff%2F279002%2F6558x4372%2F63ebd6d0c2%2Fyllas-ski-north-y1-service-center-10.jpg%2Fm%2Ffilters%3Abrightness(-6)&w=3840&q=70");
+    background-repeat:no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.dot{
+    border-style: groove;
+    border-width: 5px;
+}
+
+div{
+    width: 50%;
+    height: 500px;
+    background-color: hotpink;
+    padding: 20px;
+    border: 10px solid  firebrick;
+    margin-top: 100px;
+    margin-left: 100px;
+    text-align: justify;
+    text-decoration-line: overline;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    font-style: italic;
+    font-weight: bold;
+}
